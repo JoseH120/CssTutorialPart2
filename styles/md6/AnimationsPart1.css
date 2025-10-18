@@ -1,0 +1,119 @@
+/** EXAMPLES WITH ANIMATION */
+#animation1 {
+  border: 1px solid #333;
+  border-radius: 10px;
+  width: 100px;
+  height: 100px;
+  animation: change-background 4s ease-in-out 4s 3 normal;
+}
+/***
+**
+** Animation for examples
+**
+*/
+@keyframes change-background {
+  0% {
+    background: #2453a6;
+  }
+  50% {
+    background: #7b9a00;
+  }
+  100% {
+    background: #ff9955;
+  }
+}
+/***
+**
+** Animation for example 1 rotate animation
+**
+*/
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/** Element that will hold the animation of ratated **/
+.rotating-element {
+  /** common properties **/
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  line-height: 100px;
+  margin: 0px 15px;
+
+  /** animation properties**/
+  animation-name: rotateAnimation;
+  animation-duration: 2s;
+  animation-timing-function: linear;
+  animation-iteration-count: 5;
+}
+
+/***
+**
+** Animation for example 2 fading animation
+**
+*/
+@keyframes fadeAnimation {
+  from {
+    opacity: 0; /** starts with the element invisible **/
+  }
+  to {
+    opacity: 1; /** fade the element to fully visible **/
+  }
+}
+
+/** Element that will holds the animation for fading **/
+.fading-element {
+  /** Common properties **/
+  display: inline-block;
+  width: 200px;
+  height: 50px;
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+  /** Animation properties **/
+  animation-name: fadeAnimation;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: 1;
+}
+
+/***
+**
+** Animation for example 3 sliding animation
+**
+*/
+@keyframes slideAnimation {
+  from {
+    transform: translateX(-100%); /** starts off screen to the left **/
+  }
+  to {
+    transform: translateY(0); /** End at te element's original position. **/
+  }
+}
+
+/** Element that will holds the animation for fading **/
+.sliding-element {
+  /** Common properties **/
+  display: inline-block;
+  width: 200px;
+  height: 50px;
+  background-color: #f44336;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+  position: relative;
+  /** Animation properties **/
+  animation-name: slideAnimation;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-timing-function: ease-out;
+  animation-iteration-count: 1;
+}

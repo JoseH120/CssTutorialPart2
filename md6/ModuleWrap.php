@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="../styles/md6/ModuleWrap.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelector('header').classList.add('visible');
+        });
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Introducing Our New Product</h1>
+    </header>
+    <main>
+        <section class="product-intro">
+            <img src="https://edube.org/uploads/media/default/0001/04/product.jpg" alt="Product Image">
+            <button class="buy-now">Buy now!</button>
+        </section>
+        <section class="features">
+            <h2>Features</h2>
+            <ul>
+                <li class="feature-item">Feature 1: High Quality</li>
+                <li class="feature-item">Feature 2: Affordable Price</li>
+                <li class="feature-item">Feature 3: Easy to Use</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Product Launch</p>
+    </footer>
+</body>
+
+</html>
